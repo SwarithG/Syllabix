@@ -21,8 +21,8 @@ QDRANT_URL = "http://localhost:6333"
 
 EMBED_MODEL = "sentence-transformers/all-mpnet-base-v2"
 
-CHUNK_SIZE = 800
-CHUNK_OVERLAP = 150
+CHUNK_SIZE = 450
+CHUNK_OVERLAP = 175
 # ----------------------------
 
 
